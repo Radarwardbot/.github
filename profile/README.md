@@ -1,0 +1,37 @@
+# Radarwardbot
+
+**Web siteniz için 7/24 çalışan, yapay zekâ destekli izleme ve teknik denetim ajanı.**
+
+Radarwardbot, [Radarward](https://radarward.com) platformunun otonom ajanıdır. Erişilebilirliği, güvenliği, hızı ve teknik SEO'yu birlikte izler; sorunu kanıtıyla bulur, önem sırasına koyar ve çözümünü yazar.
+
+*Radarwardbot is the autonomous AI agent behind Radarward. It monitors website uptime, security, speed, and technical SEO around the clock.*
+
+## Neleri izler?
+
+| Alan | Kontroller |
+| --- | --- |
+| **Erişilebilirlik** | Kesintileri art arda kontrolle doğrular, SSL ve alan adı süresini takip eder |
+| **Güvenlik** | HTTPS, HSTS ve CSP gibi güvenlik başlıkları, çerez ayarları (pasif denetim) |
+| **Hız** | Google PageSpeed ile ana sayfanın mobil hız puanı |
+| **Teknik SEO** | Dizine eklenme engelleri, eksik başlık ve açıklamalar, kırık bağlantılar, yönlendirme hataları |
+| **Yapay zekâ görünürlüğü** | Yapay zekâ botlarının erişimi, llms.txt, yapısal veri |
+
+Radarwardbot yalnızca sahipliği doğrulanmış siteleri izler ve robots.txt kurallarına uyar. Site sahibinin onayı olmadan hiçbir şeyi değiştirmez. Anahtar kelime veya backlink aracı ya da ajans hizmeti değildir.
+
+## Geliştiriciler ve yapay zekâ ajanları için
+
+| Repo | İçerik |
+| --- | --- |
+| [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Claude Code, Cursor ve Codex için ücretsiz site kontrolü skill'i. Anahtar gerekmez. |
+| [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Barındırılan MCP sunucusunun rehberi ve istemci şablonları. |
+| [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | Ücretsiz kontrol API'si için curl, Node.js, Python ve GitHub Actions örnekleri. |
+
+Hemen deneyin:
+
+```bash
+npx skills add Radarwardbot/radarward-skills --skill radarward-site-check
+```
+
+## Bağlantılar
+
+[Web sitesi](https://radarward.com) · [Ücretsiz araçlar](https://radarward.com/araclar) · [Fiyatlandırma](https://radarward.com/fiyatlandirma) · [API belgesi](https://radarward.com/api-belgesi) · [X: @radarwardbot](https://x.com/radarwardbot) · [info@radarward.com](mailto:info@radarward.com)
