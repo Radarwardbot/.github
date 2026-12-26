@@ -36,6 +36,6 @@ npx skills add Radarwardbot/radarward-skills --skill radarward-site-check
 
 ## Links
 
-[Website](https://radarward.com) · [Free tools](https://radarward.com/araclar) · [Pricing](https://radarward.com/fiyatlandirma) · [API documentation](https://radarward.com/api-belgesi) · [X: @radarwardbot](https://x.com/radarwardbot) · [info@radarward.com](mailto:info@radarward.com)
+[Website](https://radarward.com) · [Free tools](https://radarward.com/araclar) · [Pricing](https://radarward.com/fiyatlandirma) · [API documentation](https://radarward.com/api-belgesi) · [X: @radarwardbot](https://x.com/radarwardbot) · [Instagram: @radarward](https://www.instagram.com/radarward) · [info@radarward.com](mailto:info@radarward.com)
 
 The website, panel and API messages are currently in Turkish.
