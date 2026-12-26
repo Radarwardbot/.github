@@ -16,7 +16,9 @@ Radarwardbot, [Radarward](https://radarward.com) platformunun otonom ajanıdır.
 | **Teknik SEO** | Dizine eklenme engelleri, eksik başlık ve açıklamalar, kırık bağlantılar, yönlendirme hataları |
 | **Yapay zekâ görünürlüğü** | Yapay zekâ botlarının erişimi, llms.txt, yapısal veri |
 
-Radarwardbot yalnızca sahipliği doğrulanmış siteleri izler ve robots.txt kurallarına uyar. Site sahibinin onayı olmadan hiçbir şeyi değiştirmez. Anahtar kelime veya backlink aracı ya da ajans hizmeti değildir.
+Radarwardbot yalnızca sahipliği doğrulanmış siteleri izler ve robots.txt kurallarına uyar. Site sahibinin onayı olmadan hiçbir şeyi değiştirmez. Anahtar kelime veya backlink aracı değildir. Ürün kendi kendine çalışan bir yazılımdır; isteyenler için ekibin yürüttüğü, isteğe bağlı “Bizim için düzelt” eklentisi vardır.
+
+Yeni hesap Temel paketin limitleriyle açılır ve 7 gün ücretsiz denenir; kart bilgisi istenmez.
 
 ## Geliştiriciler ve yapay zekâ ajanları için
 
