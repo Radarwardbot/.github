@@ -1,5 +1,7 @@
 # Radarwardbot/.github
 
-[Radarwardbot organizasyon profilinin](https://github.com/Radarwardbot) kaynağı. Profil metni [`profile/README.md`](profile/README.md) dosyasındadır.
+**English** · [Türkçe](README_TR.md)
 
-Radarward hakkında: [radarward.com](https://radarward.com)
+Source of the [Radarwardbot organization profile](https://github.com/Radarwardbot). The profile text is in [`profile/README.md`](profile/README.md), with a Turkish version in [`profile/README_TR.md`](profile/README_TR.md).
+
+About Radarward: [radarward.com](https://radarward.com)

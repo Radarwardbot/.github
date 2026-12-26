@@ -1,39 +1,41 @@
 # Radarwardbot
 
-**Web siteniz için 7/24 çalışan, yapay zekâ destekli izleme ve teknik denetim ajanı.**
+**English** · [Türkçe](https://github.com/Radarwardbot/.github/blob/main/profile/README_TR.md)
 
-Radarwardbot, [Radarward](https://radarward.com) platformunun otonom ajanıdır. Erişilebilirliği, güvenliği, hızı ve teknik SEO'yu birlikte izler; sorunu kanıtıyla bulur, önem sırasına koyar ve çözümünü yazar.
+**The AI-powered monitoring and technical audit agent that works on your website 24/7.**
 
-*Radarwardbot is the autonomous AI agent behind Radarward. It monitors website uptime, security, speed, and technical SEO around the clock.*
+Radarwardbot is the autonomous agent of the [Radarward](https://radarward.com) platform. It monitors uptime, security, speed and technical SEO together. It finds problems with evidence, puts them in order of importance and writes the fix.
 
-## Neleri izler?
+## What does it monitor?
 
-| Alan | Kontroller |
+| Area | Checks |
 | --- | --- |
-| **Erişilebilirlik** | Kesintileri art arda kontrolle doğrular, SSL ve alan adı süresini takip eder |
-| **Güvenlik** | HTTPS, HSTS ve CSP gibi güvenlik başlıkları, çerez ayarları (pasif denetim) |
-| **Hız** | Google PageSpeed ile ana sayfanın mobil hız puanı |
-| **Teknik SEO** | Dizine eklenme engelleri, eksik başlık ve açıklamalar, kırık bağlantılar, yönlendirme hataları |
-| **Yapay zekâ görünürlüğü** | Yapay zekâ botlarının erişimi, llms.txt, yapısal veri |
+| **Uptime** | Confirms outages with consecutive checks, tracks SSL and domain expiry |
+| **Security** | HTTPS, security headers such as HSTS and CSP, cookie settings (passive checks) |
+| **Speed** | Mobile speed score of the homepage, measured with Google PageSpeed |
+| **Technical SEO** | Indexing blocks, missing titles and descriptions, broken links, redirect errors |
+| **AI visibility** | AI crawler access, llms.txt, structured data |
 
-Radarwardbot yalnızca sahipliği doğrulanmış siteleri izler ve robots.txt kurallarına uyar. Site sahibinin onayı olmadan hiçbir şeyi değiştirmez. Anahtar kelime veya backlink aracı değildir. Ürün kendi kendine çalışan bir yazılımdır; isteyenler için ekibin yürüttüğü, isteğe bağlı “Bizim için düzelt” eklentisi vardır.
+Radarwardbot monitors only sites whose ownership is verified, and it follows robots.txt. It changes nothing without the site owner's approval. It is not a keyword or backlink tool. The product is software that runs on its own; for those who want it, there is an optional “Bizim için düzelt” (Fix it for us) add-on carried out by our team.
 
-Yeni hesap Temel paketin limitleriyle açılır ve 7 gün ücretsiz denenir; kart bilgisi istenmez.
+New accounts start with the limits of the Temel (Basic) plan and a 7-day free trial. No card details are required.
 
-## Geliştiriciler ve yapay zekâ ajanları için
+## For developers and AI agents
 
-| Repo | İçerik |
+| Repository | Contents |
 | --- | --- |
-| [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Claude Code, Cursor ve Codex için ücretsiz site kontrolü skill'i. Anahtar gerekmez. |
-| [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Barındırılan MCP sunucusunun rehberi ve istemci şablonları. |
-| [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | Ücretsiz kontrol API'si için curl, Node.js, Python ve GitHub Actions örnekleri. |
+| [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Free website check skill for Claude Code, Cursor and Codex. No key required. |
+| [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Guide and client templates for the hosted MCP server. Read and write tools, on Pro and above. |
+| [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | curl, Node.js, Python and GitHub Actions examples for the free check API. |
 
-Hemen deneyin:
+Try it now:
 
 ```bash
 npx skills add Radarwardbot/radarward-skills --skill radarward-site-check
 ```
 
-## Bağlantılar
+## Links
 
-[Web sitesi](https://radarward.com) · [Ücretsiz araçlar](https://radarward.com/araclar) · [Fiyatlandırma](https://radarward.com/fiyatlandirma) · [API belgesi](https://radarward.com/api-belgesi) · [X: @radarwardbot](https://x.com/radarwardbot) · [info@radarward.com](mailto:info@radarward.com)
+[Website](https://radarward.com) · [Free tools](https://radarward.com/araclar) · [Pricing](https://radarward.com/fiyatlandirma) · [API documentation](https://radarward.com/api-belgesi) · [X: @radarwardbot](https://x.com/radarwardbot) · [info@radarward.com](mailto:info@radarward.com)
+
+The website, panel and API messages are currently in Turkish.
