@@ -27,6 +27,8 @@ New accounts start with the limits of the Temel (Basic) plan and a 7-day free tr
 | [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Free website check skill for Claude Code, Cursor and Codex. No key required. |
 | [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Guide and client templates for the hosted MCP server. Read and write tools, on Pro and above. |
 | [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | curl, Node.js, Python and GitHub Actions examples for the free check API. |
+| [radarward-check](https://github.com/Radarwardbot/radarward-check) | Free open-source command-line tool and GitHub Action for a one-time website check. No key required. |
+| [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring) | Curated list of tools and resources for technical SEO and website monitoring. |
 
 Try it now:
 

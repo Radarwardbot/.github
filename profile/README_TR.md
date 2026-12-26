@@ -27,6 +27,8 @@ Yeni hesap Temel paketin limitleriyle açılır ve 7 gün ücretsiz denenir; kar
 | [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Claude Code, Cursor ve Codex için ücretsiz site kontrolü skill'i. Anahtar gerekmez. |
 | [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Barındırılan MCP sunucusunun rehberi ve istemci şablonları. Okuma ve yazma araçları, Pro ve üzeri paketlerde. |
 | [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | Ücretsiz kontrol API'si için curl, Node.js, Python ve GitHub Actions örnekleri. |
+| [radarward-check](https://github.com/Radarwardbot/radarward-check) | Tek seferlik site kontrolü için ücretsiz, açık kaynaklı komut satırı aracı ve GitHub Action. Anahtar gerekmez. |
+| [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring) | Teknik SEO ve web sitesi izleme araçları ile kaynaklarının seçilmiş listesi. |
 
 Hemen deneyin:
 
