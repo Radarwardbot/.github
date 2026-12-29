@@ -1,43 +1,57 @@
-# Radarwardbot
+<p align="center">
+  <a href="https://radarward.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Radarwardbot/radarward/main/assets/banner-dark.png">
+      <img src="https://raw.githubusercontent.com/Radarwardbot/radarward/main/assets/banner-light.png" alt="Radarward: the AI agent that watches your website 24/7. Technical SEO, security, uptime, speed and AI visibility.">
+    </picture>
+  </a>
+</p>
 
-**English** · [Türkçe](https://github.com/Radarwardbot/.github/blob/main/profile/README_TR.md)
+[Radarward](https://radarward.com) is a 24/7 AI agent for your website. The agent, **Radarwardbot**, monitors technical SEO, security, uptime, speed and AI visibility, then shows you what broke, the evidence and how to fix it.
 
-**The AI-powered monitoring and technical audit agent that works on your website 24/7.**
+**Start here:** [Radarwardbot/radarward](https://github.com/Radarwardbot/radarward) has the documentation, roadmap and feedback.
 
-Radarwardbot is the autonomous agent of the [Radarward](https://radarward.com) platform. It monitors uptime, security, speed and technical SEO together. It finds problems with evidence, puts them in order of importance and writes the fix.
-
-## What does it monitor?
+## What it monitors
 
 | Area | Checks |
 | --- | --- |
-| **Uptime** | Confirms outages with consecutive checks, tracks SSL and domain expiry |
+| **Uptime** | Confirms an outage before alerting you, and tracks certificate and domain expiry |
+| **Technical SEO** | Indexing blocks, titles and descriptions, broken links, redirects |
 | **Security** | HTTPS, security headers such as HSTS and CSP, cookie settings (passive checks) |
-| **Speed** | Mobile speed score of the homepage, measured with Google PageSpeed |
-| **Technical SEO** | Indexing blocks, missing titles and descriptions, broken links, redirect errors |
-| **AI visibility** | AI crawler access, llms.txt, structured data |
+| **Speed** | Mobile performance of your home page, measured with Google PageSpeed |
+| **AI visibility** | AI crawler access, llms.txt, and whether AI answers mention your brand |
 
-Radarwardbot monitors only sites whose ownership is verified, and it follows robots.txt. It changes nothing without the site owner's approval. It is not a keyword or backlink tool. The product is software that runs on its own; for those who want it, there is an optional “Bizim için düzelt” (Fix it for us) add-on carried out by our team.
+Radarwardbot scans only sites whose ownership is verified, and it follows robots.txt. It changes nothing without your approval.
 
-New accounts start with the limits of the Temel (Basic) plan and a 7-day free trial. No card details are required.
+## Free to use
 
-## For developers and AI agents
+[Create a free account](https://radarward.com/signup). The free plan includes:
 
-| Repository | Contents |
+| Sites | Crawl | Uptime check | AI visibility | History |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | 500 pages per week | Every 5 minutes | 3 questions per month | 30 days |
+
+Advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+
+## Repositories
+
+| Repository | What it is |
 | --- | --- |
-| [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Free website check skill for Claude Code, Cursor and Codex. No key required. |
-| [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Guide and client templates for the hosted MCP server. Read and write tools, on Pro and above. |
-| [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | curl, Node.js, Python and GitHub Actions examples for the free check API. |
-| [radarward-check](https://github.com/Radarwardbot/radarward-check) | Free open-source command-line tool and GitHub Action for a one-time website check. No key required. |
-| [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring) | Curated list of tools and resources for technical SEO and website monitoring. |
+| [radarward](https://github.com/Radarwardbot/radarward) | Documentation, roadmap and feedback |
+| [radarward-check](https://github.com/Radarwardbot/radarward-check) | Open-source CLI and GitHub Action for a one-time website check |
+| [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Tool reference and client templates for the hosted MCP server |
+| [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Website check skill for Claude Code, Cursor and Codex |
+| [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | curl, Node.js, Python and GitHub Actions examples for the free check API |
+| [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring) | Curated tools for uptime, technical SEO, security and AI search |
 
-Try it now:
+Check a site from your terminal, with no account or API key:
 
 ```bash
-npx skills add Radarwardbot/radarward-skills --skill radarward-site-check
+npx --allow-git=root github:Radarwardbot/radarward-check example.com
 ```
+
+With npm 11 or older, leave out `--allow-git=root`.
 
 ## Links
 
-[Website](https://radarward.com) · [Free tools](https://radarward.com/araclar) · [Pricing](https://radarward.com/fiyatlandirma) · [API documentation](https://radarward.com/api-belgesi) · [X: @radarwardbot](https://x.com/radarwardbot) · [Instagram: @radarward](https://www.instagram.com/radarward) · [info@radarward.com](mailto:info@radarward.com)
-
-The website, panel and API messages are currently in Turkish.
+[Website](https://radarward.com) · [Free tools](https://radarward.com/tools) · [API documentation](https://radarward.com/api-docs) · [Status](https://radarward.com/status) · [X: @radarwardbot](https://x.com/radarwardbot) · [Instagram: @radarward](https://www.instagram.com/radarward) · [info@radarward.com](mailto:info@radarward.com)
