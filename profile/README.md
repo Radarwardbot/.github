@@ -31,7 +31,7 @@ Radarwardbot scans only sites whose ownership is verified, and it follows robots
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | 500 pages per week | Every 5 minutes | 3 questions per month | 30 days |
 
-Advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP and the read API are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ## Repositories
 
