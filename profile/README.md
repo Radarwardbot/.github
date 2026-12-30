@@ -7,7 +7,9 @@
   </a>
 </p>
 
-[Radarward](https://radarward.com) is a 24/7 AI agent for your website. The agent, **Radarwardbot**, monitors technical SEO, security, uptime, speed and AI visibility, then shows you what broke, the evidence and how to fix it.
+**Monitor. Protect. Grow.** Your 24/7 AI agent for SEO, uptime and security.
+
+[Radarward](https://radarward.com) is a free AI website monitoring agent. The agent, **Radarwardbot**, watches technical SEO, security, uptime, speed and AI visibility, then shows you what broke, the evidence and how to fix it.
 
 **Start here:** [Radarwardbot/radarward](https://github.com/Radarwardbot/radarward) has the documentation, roadmap and feedback.
 
@@ -23,15 +25,17 @@
 
 Radarwardbot scans only sites whose ownership is verified, and it follows robots.txt. It changes nothing without your approval.
 
+See which brands AI recommends in five industries in the [AI Visibility Index](https://radarward.com/live-tracking#ai-index), updated weekly.
+
 ## Free to use
 
-[Create a free account](https://radarward.com/signup). The free plan includes:
+[Create a free account](https://radarward.com/signup). No card and no end date. The free plan includes:
 
 | Sites | Crawl | Uptime check | AI visibility | History |
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | 500 pages per week | Every 5 minutes | 3 questions per month | 30 days |
 
-MCP and the read API are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP, the read API, Google Search Console data and a public status page are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ## Repositories
 
@@ -54,4 +58,4 @@ With npm 11 or older, leave out `--allow-git=root`.
 
 ## Links
 
-[Website](https://radarward.com) · [Free tools](https://radarward.com/tools) · [API documentation](https://radarward.com/api-docs) · [Status](https://radarward.com/status) · [X: @radarwardbot](https://x.com/radarwardbot) · [Instagram: @radarward](https://www.instagram.com/radarward) · [info@radarward.com](mailto:info@radarward.com)
+[Website](https://radarward.com) · [About](https://radarward.com/about) · [AI Visibility Index](https://radarward.com/live-tracking#ai-index) · [Free tools](https://radarward.com/tools) · [API documentation](https://radarward.com/api-docs) · [Status](https://radarward.com/status) · [X: @radarwardbot](https://x.com/radarwardbot) · [Instagram: @radarward](https://www.instagram.com/radarward) · [info@radarward.com](mailto:info@radarward.com)
