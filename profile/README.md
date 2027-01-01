@@ -60,10 +60,10 @@ https://radarward.com/api/mcp
 Check a site from your terminal, with no account or API key:
 
 ```bash
-npx --allow-git=root github:Radarwardbot/radarward-cli check example.com
+npx radarward example.com
 ```
 
-With npm 11 or older, leave out `--allow-git=root`.
+It needs Node.js 18 or newer.
 
 ## Links
 
