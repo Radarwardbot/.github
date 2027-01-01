@@ -42,7 +42,8 @@ MCP, the read API, Google Search Console data and a public status page are free 
 | Repository | What it is |
 | --- | --- |
 | [radarward](https://github.com/Radarwardbot/radarward) | Documentation, roadmap and feedback |
-| [radarward-check](https://github.com/Radarwardbot/radarward-check) | Open-source CLI and GitHub Action for a one-time website check |
+| [radarward-cli](https://github.com/Radarwardbot/radarward-cli) | Open-source command-line tool for a one-time website check |
+| [radarward-action](https://github.com/Radarwardbot/radarward-action) | GitHub Action that runs the same check after each deploy |
 | [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Tool reference and client templates for the hosted MCP server |
 | [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Website check skill for Claude Code, Cursor and Codex |
 | [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | curl, Node.js, Python and GitHub Actions examples for the free check API |
@@ -51,7 +52,7 @@ MCP, the read API, Google Search Console data and a public status page are free 
 Check a site from your terminal, with no account or API key:
 
 ```bash
-npx --allow-git=root github:Radarwardbot/radarward-check example.com
+npx --allow-git=root github:Radarwardbot/radarward-cli check example.com
 ```
 
 With npm 11 or older, leave out `--allow-git=root`.
