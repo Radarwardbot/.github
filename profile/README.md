@@ -35,7 +35,7 @@ See which brands AI recommends in five industries in the [AI Visibility Index](h
 | :---: | :---: | :---: | :---: | :---: |
 | 1 | 500 pages per week | Every 5 minutes | 3 questions per month | 30 days |
 
-MCP, the read API, Google Search Console data and a public status page are free on every plan. Write access and other advanced features are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
+MCP, the read API, Google Search Console data and a public status page are free on every plan. Write access over MCP and the API, and Telegram and webhook alerts, are included on Pro and above. Bigger plans are available on request: open a ticket in the support section of your [dashboard](https://radarward.com/login), or write to [info@radarward.com](mailto:info@radarward.com).
 
 ## Repositories
 
@@ -43,11 +43,19 @@ MCP, the read API, Google Search Console data and a public status page are free 
 | --- | --- |
 | [radarward](https://github.com/Radarwardbot/radarward) | Documentation, roadmap and feedback |
 | [radarward-cli](https://github.com/Radarwardbot/radarward-cli) | Open-source command-line tool for a one-time website check |
-| [radarward-action](https://github.com/Radarwardbot/radarward-action) | GitHub Action that runs the same check after each deploy |
+| [radarward-action](https://github.com/Radarwardbot/radarward-action) | GitHub Action that runs the same check after each deploy. On [GitHub Marketplace](https://github.com/marketplace/actions/radarward-site-check) |
 | [radarward-mcp](https://github.com/Radarwardbot/radarward-mcp) | Tool reference and client templates for the hosted MCP server |
 | [radarward-skills](https://github.com/Radarwardbot/radarward-skills) | Website check skill for Claude Code, Cursor and Codex |
 | [radarward-examples](https://github.com/Radarwardbot/radarward-examples) | curl, Node.js, Python and GitHub Actions examples for the free check API |
 | [awesome-website-monitoring](https://github.com/Radarwardbot/awesome-website-monitoring) | Curated tools for uptime, technical SEO, security and AI search |
+
+Connect Claude, Cursor or another assistant to the remote MCP server and sign in with your Radarward account; no key needed:
+
+```text
+https://radarward.com/api/mcp
+```
+
+[Add to Cursor](https://cursor.com/en/install-mcp?name=radarward&config=eyJ1cmwiOiJodHRwczovL3JhZGFyd2FyZC5jb20vYXBpL21jcCJ9) · [Get started in 2 minutes](https://radarward.com/api-docs#quickstart)
 
 Check a site from your terminal, with no account or API key:
 
